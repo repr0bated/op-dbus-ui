@@ -1,0 +1,5 @@
+{
+  "name": "MCP State Authority",
+  "description": "A demonstration of an authoritative state system where a chatbot utilizes the Model Context Protocol (MCP) to execute tools deterministically to modify system state.",
+  "requestFramePermissions": []
+}

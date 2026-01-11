@@ -1,0 +1,35 @@
+
+<div class="flex h-full flex-col">
+  <!-- Header -->
+  <header class="border-b border-zinc-800 bg-zinc-900/50 p-4 flex items-center justify-between backdrop-blur-sm">
+    <div class="flex items-center gap-3">
+      <div class="h-3 w-3 rounded-full bg-emerald-500 shadow-[0_0_10px_rgba(16,185,129,0.5)]"></div>
+      <h1 class="text-lg font-bold tracking-tight text-white">MCP <span class="text-zinc-400 font-normal">State Authority</span></h1>
+    </div>
+    <div class="text-xs text-zinc-500 font-mono">system.status: ONLINE</div>
+  </header>
+
+  <!-- Main Content Grid -->
+  <main class="flex-1 overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-0 lg:gap-px bg-zinc-800">
+    
+    <!-- Left: Chat Interface (Interaction Layer) -->
+    <div class="lg:col-span-4 bg-zinc-950 flex flex-col h-full overflow-hidden border-r border-zinc-800 relative z-10">
+      <app-chat-interface class="h-full"></app-chat-interface>
+    </div>
+
+    <!-- Center/Right: Authoritative State & Tool Logs -->
+    <div class="lg:col-span-8 bg-zinc-950 flex flex-col h-full overflow-hidden">
+      
+      <!-- Top: Visual State Representation -->
+      <div class="h-1/2 border-b border-zinc-800 p-6 overflow-y-auto">
+        <app-system-monitor></app-system-monitor>
+      </div>
+
+      <!-- Bottom: MCP Tool Execution Log -->
+      <div class="h-1/2 bg-zinc-900/30 flex flex-col">
+        <app-tool-log></app-tool-log>
+      </div>
+
+    </div>
+  </main>
+</div>
